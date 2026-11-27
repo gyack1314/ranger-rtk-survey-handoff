@@ -1,0 +1,70 @@
+{
+  "sources": {
+    "N": {
+      "frame": "N21",
+      "band": "L1",
+      "base": [
+        0,
+        0
+      ],
+      "max_distance": 70,
+      "max_age": 4
+    },
+    "S": {
+      "frame": "S19",
+      "band": "L1",
+      "base": [
+        130,
+        0
+      ],
+      "max_distance": 80,
+      "max_age": 6
+    }
+  },
+  "rovers": {
+    "r1": {
+      "slots": 2,
+      "bands": [
+        "L1"
+      ]
+    },
+    "r2": {
+      "slots": 1,
+      "bands": [
+        "L1"
+      ]
+    }
+  },
+  "plots": {
+    "west": {
+      "corners": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "fixed": [
+        "W1",
+        "W4"
+      ],
+      "error_cm": 7
+    },
+    "east": {
+      "corners": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "fixed": [
+        "E2"
+      ],
+      "error_cm": 9
+    }
+  },
+  "control_points": [
+    "C0",
+    "C1",
+    "C2"
+  ]
+}

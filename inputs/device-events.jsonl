@@ -1,0 +1,28 @@
+{"received": 0, "kind": "survey", "source": "desk", "data": {"id": "pW", "plot": "west", "rover": "r1", "until": 100}}
+{"received": 1, "kind": "survey", "source": "desk", "data": {"id": "pE", "plot": "east", "rover": "r2", "until": 90}}
+{"received": 4, "kind": "source_applied", "source": "r2", "data": {"source": "S", "session": "s2", "at": 4}}
+{"received": 8, "kind": "source_applied", "source": "r1", "data": {"source": "N", "session": "n1", "at": 7}}
+{"received": 12, "kind": "fix", "source": "r1", "data": {"point": "W1", "session": "n1", "frame": "N21", "mode": "fixed", "xy": [45.02, 19.96], "err": 4, "at": 11, "corr_age": 1}}
+{"received": 12, "kind": "fix", "source": "r2", "data": {"point": "E1", "session": "s2", "frame": "S19", "mode": "fixed", "xy": [94.01, 8], "err": 4, "at": 11, "corr_age": 2}}
+{"received": 18, "kind": "fix", "source": "r1", "data": {"point": "W2", "session": "n1", "frame": "N21", "mode": "fixed", "xy": [56, 19.95], "err": 5, "at": 17, "corr_age": 2}}
+{"received": 20, "kind": "quality", "source": "N", "data": {"link": "degraded", "latency": 8}}
+{"received": 20, "kind": "fix", "source": "r2", "data": {"point": "E2", "session": "s2", "frame": "S19", "mode": "fixed", "xy": [103.98, 8.05], "err": 4, "at": 19, "corr_age": 2}}
+{"received": 21, "kind": "subscribe", "source": "r1", "data": {"source": "S", "session": "s1"}}
+{"received": 25, "kind": "source_applied", "source": "r1", "data": {"source": "S", "session": "s1", "at": 24}}
+{"received": 26, "kind": "fix", "source": "r1", "data": {"point": "W3", "session": "s1", "frame": "S19", "mode": "float", "xy": [54.62, 30.02], "err": 25, "at": 25, "corr_age": 2}}
+{"received": 29, "kind": "fix", "source": "r1", "data": {"point": "W3", "session": "s1", "frame": "S19", "mode": "fixed", "xy": [54.52, 30.07], "err": 4, "at": 28, "corr_age": 2}}
+{"received": 30, "kind": "fix", "source": "r2", "data": {"point": "E3", "session": "s2", "frame": "S19", "mode": "fixed", "xy": [104.06, 16.04], "err": 4, "at": 29, "corr_age": 2}}
+{"received": 31, "kind": "fix", "source": "r1", "data": {"point": "W4", "session": "n1", "frame": "N21", "mode": "fixed", "xy": [45.01, 29.9], "err": 5, "at": 23, "corr_age": 2}}
+{"received": 33, "kind": "submit", "source": "desk", "data": {"id": "pW", "submission": "s-W1"}}
+{"received": 37, "kind": "control", "source": "r1", "data": {"point": "C0", "frame": "N21", "xy": [49, 20], "at": 22, "err": 3}}
+{"received": 38, "kind": "fix", "source": "r2", "data": {"point": "E4", "session": "s2", "frame": "S19", "mode": "fixed", "xy": [94.03, 16.04], "err": 5, "at": 37, "corr_age": 3}}
+{"received": 40, "kind": "fix", "source": "r2", "data": {"point": "E1", "session": "s2", "frame": "S19", "mode": "fixed", "xy": [94.02, 8.01], "err": 4, "at": 39, "corr_age": 1}}
+{"received": 42, "kind": "control", "source": "r1", "data": {"point": "C0", "frame": "S19", "xy": [47.5, 20.1], "at": 41, "err": 4}}
+{"received": 42, "kind": "submit", "source": "desk", "data": {"id": "pE", "submission": "s-E1"}}
+{"received": 45, "kind": "release_requested", "source": "r2", "data": {"session": "s2", "source": "S"}}
+{"received": 46, "kind": "resurvey", "source": "desk", "data": {"point": "W3", "before": 75, "rover_options": ["r1", "r2"]}}
+{"received": 53, "kind": "control", "source": "r1", "data": {"point": "C1", "frame": "N21", "xy": [50, 30], "at": 23, "err": 3}}
+{"received": 56, "kind": "control", "source": "r1", "data": {"point": "C1", "frame": "S19", "xy": [48.51, 30.12], "at": 55, "err": 3}}
+{"received": 61, "kind": "source_released", "source": "r2", "data": {"session": "s2", "source": "S", "at": 59}}
+{"received": 62, "kind": "control", "source": "r1", "data": {"point": "C2", "frame": "N21", "xy": [51, 22], "at": 23, "err": 3}}
+{"received": 63, "kind": "control", "source": "r1", "data": {"point": "C2", "frame": "S19", "xy": [50.76, 22.12], "at": 62, "err": 3}}
